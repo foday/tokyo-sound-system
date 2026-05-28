@@ -1,0 +1,6 @@
+{
+  "name": "Tokyo Sound System",
+  "description": "Interactive Japanese streetwear grunge landing page featuring an ambient audio player, street poster generator, and neon dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
